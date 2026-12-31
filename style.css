@@ -1,0 +1,98 @@
+header{
+    background-color: white;
+    width: 100%;
+    height: 50px;
+    margin: auto;
+    border-radius: 10px
+}
+.logo{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: normal;
+    color: #123456;
+    text-align: center;
+}
+.logo span{
+    color: red;
+    font-size: 40px;
+}
+body{
+     background-image: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+     url(images/img3.jpg);
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+     
+}
+.boxs{
+   margin-top: 10px;
+    display: flex;
+    width:60%;
+    justify-content: center;
+    border-radius: 15px;
+    margin: auto;
+}
+
+.box{
+    background-color: white;
+    width: 60%;
+    margin-top: 30px;
+    height: 550px;
+    border-radius: 5px;
+    
+
+}
+
+
+   
+.img{
+    width: 97%;
+    height: 530px;
+    box-shadow: 7px 4px 3px gray;
+    border-radius: 15px;
+    margin-top: 10px;
+    
+}
+h2{
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.fom{
+    text-align: center;
+}
+
+.champ{
+    margin-bottom: 18px;
+    text-align: left;
+}
+.champ label{
+    
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left:25px ;
+    
+}
+.champ input{
+    width:75%;
+    padding: 10px 12px;
+    border-radius: 15px;
+    border: 1px solid gray;  
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    margin-left:25px ;
+}
+span{
+    color: rgb(37, 118, 205);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+button{
+    color: white;
+    background-color: rgb(37, 118, 205) ;
+    border: 3px solid white;
+    border-radius: 2vmin;
+    padding: 10px 12px;
+}

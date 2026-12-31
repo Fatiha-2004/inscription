@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo"><span>S</span>teeple</h1>
+    </header>
+    <div class="boxs">
+    <div class="box box2">
+        <h2>Inscription</h2>
+        <form action="inscription.php" method="post" class="fom">
+            <div class="champ">
+            <label  for="prenom"> Prénom</label><br>
+            <input  type="text" id="prenom" name="prenom" placeholder="Ex: Jean"><br>
+            </div>
+            <div class="champ">
+            <label for="nom"> Nom</label><br>
+            <input  type="text" id="nom" name="nom" placeholder="Ex: Dupont"><br>
+            </div>
+            <div class="champ">
+            <label  for="mail"> Email</label><br>
+            <input  type="text" id="mail" name="mail" placeholder="Ex: jeandupont@gmail.com"><br>
+            </div>
+            <div class="champ">
+            <label for="pswd"> Créer mot de passe</label><br>
+            <input  type="password" id="pswd" name="mot de passe"  minlength="8"><br>
+            </div>
+            <p>En cliquant sur "Je m'inscris", vous acceptez nos <span>Conditions d'utilisation</span>
+            </p>
+            <button>Je m'inscris</button>
+        </form>
+
+    </div>
+    <div class="box box1"> <img class="img" src="images/img3.jpg"></div>
+    </div>
+</body>
+</html>
